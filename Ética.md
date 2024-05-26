@@ -23,9 +23,11 @@ En este caso brindaremos un servicio como grupo de profesionales en ciencias inf
 9. DEL DOMICILIO Y LA JURISDICCIÓN: Obligación de constituir domicilio y designar la jurisdicción a los que verán atenidos en caso de problemas que deriben del contrato.
 
 **2. Describir quiénes y ante quién deben matricularse a nivel provincial para ejercer la Profesión.**
+
 Los integrantes deberemos estar matriculados en el Consejo de Profesionales de Ciencias Informáticas de la Provincia de Córdoba, bajo el tipo Socio Activo, quedando afectados, debido al ejercicio de la profesión, a las normas establecidas mediante su estatuto y a la Ley 7642/87 y las leyes que apliquen.
 
 **3. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.**
+
 En caso que alguno de los integrantes no esté matriculado en el Consejo y ejerza la profesión, será penado con multa que oscilan entre las 10 y las 500 veces el valor del derecho de inscripción a la matrícula.
 
 **4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.**
