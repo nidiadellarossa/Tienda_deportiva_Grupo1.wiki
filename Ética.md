@@ -52,6 +52,8 @@ Para obtener asesoramiento legal específico sobre un caso de negligencia por pa
 
 **8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
 
+Actuar de manera ética implica mantener la profesionalidad, la transparencia y la colaboración tanto con el cliente como con los colegas. Esto no solo garantiza una transición suave y sin conflictos, sino que también fortalece la reputación profesional y muestra un compromiso con los estándares éticos en el campo del desarrollo de software.
+
 
 
 
