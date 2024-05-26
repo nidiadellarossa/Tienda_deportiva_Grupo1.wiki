@@ -32,6 +32,7 @@ Como profesionales que nos dedicamos a la ciencia informática es imprescindible
 
 **5. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.**
 
+Si uno de los integrantes reutiliza el código para un proyecto personal sin el consentimiento de los demás, los otros integrantes pueden enviar una carta documento solicitando el cese inmediato del uso del código y la eliminación de cualquier copia en su poder. Si no se obtiene respuesta favorable, se puede proceder con una denuncia formal ante las autoridades competentes. 
 
 **6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.**
 
