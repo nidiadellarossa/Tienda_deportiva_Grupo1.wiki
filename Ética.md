@@ -45,6 +45,10 @@ Si el hecho se configura como delito penal, se procede a presentar una denuncia,
 En caso que la base de datos sea adulterada de manera externa, sin autorización de los propietarios de la misma, el instrumento legal que respalda a la empresa u organización es la Ley de Datos Personales 25.326 , la Ley de Propiedad Intelectual 11.723 y también la Ley de Firma Digital 25.506. También puede tomarse como instrumento de respaldo para la empresa el Código Penal Argentino.
 
 **7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
+Considerando que los programadores y la empresa se encuentran en la provincia de Córdoba , Argentina:
+
+Cuando un programador incurra en negligencia, las partes afectadas podrían recurrir al Código Civil y Comercial de la Nación, que establece las normativas sobre responsabilidad civil por daños y perjuicios. Además, podrían aplicarse leyes específicas relacionadas con la industria de la tecnología y la informática, así como jurisprudencia local que haya sentado precedentes en casos similares.
+Para obtener asesoramiento legal específico sobre un caso de negligencia por parte de un programador en la provincia de Córdoba, sería recomendable consultar a un abogado especializado en derecho informático o tecnológico con conocimiento detallado de las leyes y regulaciones locales. Este tipo de abogado podrá brindar orientación sobre los instrumentos legales aplicables y representar a las partes afectadas en el proceso legal correspondiente.
 
 **8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
 
