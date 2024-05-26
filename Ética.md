@@ -28,6 +28,7 @@ En este caso brindaremos un servicio como grupo de profesionales en ciencias inf
 
 **4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.**
 
+Como profesionales que nos dedicamos a la ciencia informática es imprescindible la práctica de la discreción y el secreto profesional en todo lo que está relacionado con la actitud de servicio hacia las otras personas. Por ello, como equipo de trabajo si se da una situación en la que un integrante del grupo de trabajo no cumple con los principios éticos y morales que rigen la profesión, inmediatamente hay que evitar que continúe en contacto con los datos y la información que el cliente nos ha encomendado y luego de ser separado, se requerirá el accionar de profesionales que sean capaces de determinar el daño producido. Si se lo encontrara culpable de proporcionar o revelar a otro información registrada en un archivo o en un banco de datos personales cuyo secreto está obligado a preservar en función de sus responsabilidades será pasible de ser juzgado y podría tener una la pena de prisión de un (1) mes a dos (2) años que estipula el Art. 157 bis del Código Penal.
 
 **5. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.**
 
