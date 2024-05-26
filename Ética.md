@@ -1,0 +1,47 @@
+**1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.**
+
+Las empresa "Sport" es una empresa dedicada a la comercialización de productos deportivos para mujeres, hombres y niños, que está formada por dos socios principales que se encargan de la gestión del negocio y atienden principalmente la administración y el control de stock, tienen una única sucursal con dos empleados que comercializan y uno de ellos es el encargado del manejo de la caja. En vísperas de un gran crecimiento y la posibilidad de abrir una segunda sucursal, han decidido ordenar su gestión del negocio para poder tener información más precisa de la actividad que se lleva a cabo de manera diaria y optaron por la contratación de profesionales independientes de sistemas con los cuales puedan trabajar en sus requerimientos para lograr asesorarse y constriur un sistema de gestión de su tienda deportiva.
+
+En este caso brindaremos un servicio como grupo de profesionales en ciencias informáticas a una comercio que ha contratado nuestros servicios para la creación de una plataforma que lo ayude con el manejo de su negocio, es por ello que consideramos oportuno conformar con nuestro cliente un "contrato de locación de servicios" que deje pautada cómo será la tarea encomendada, es por ello que algunas de las cláusulas principales que debiera tener son:
+
+1. DEL OBJETO DEL CONTRATO: Definición de quiénes son los contratantes "LA EMPRESA" como quién contrata los servicios y "LOS PRESTADORES" que definen el producto que se comprometen a entregar, la tecnología que utilizarán, la modalidad de prestación del servicios, el tiempo aproximada en que se realizaran los entregables y todas otras cuestiones que hagan a la definición clara del trabajo comprometido.
+
+2. DEL PLAZO: Definición de todos los tiempos que se manejarán en función de un plazo mínimo de duración y si ese plazo será prorrogable o no.
+
+3. DEL PRECIO: Definición de cómo LA EMPRESA abonará a LOS PRESTADORES las sumas de dinero que se acuerden por el trabajo. Además, se dejará expresa la facturación que se emitirá, ya que LOS PRESTADORES se obligan a facturar dando cumplimiento a todas las leyes, decretos y resoluciones que la Administración Federal de Ingresos Públicos (AFIP) determine como aplicables en estos casos. Asimismo, LOS PRESTADORES podrán aceptar que antes de realizar cada pago, LA EMPRESA haga todas las retenciones que por ley corresponda de acuerdo a su condición impositiva.
+
+4. DE LA CONFIDENCIALIDAD: Toda información que LA EMPRESA proporcione a LOS PRESTADORES en virtud del contrato, constituye información confidencial, quienes reconocen expresamente la importancia del mantenimiento de dicha confidencialidad, obligándose a tomar los recaudos necesarios para su protección, evitar su divulgación, revelación ante terceros, y su uso en cualquier forma por parte de toda persona física o jurídica que no sea parte del contrato. LOS PRESTADORES se obligan a indemnizar a LA EMPRESA llegado el caso, por el uso abusivo de la información proporcionada.
+
+5. DE LA RELACIÓN LOCADORA-LOCATARIO: En estás cláusulas ambas partes entienden y manifiestan que la única relación existente entre ellas, es la que resulta del presente contrato de locación de servicios. Siendo LA EMPRESA una entidad jurídica, económica, y financieramente independiente de LOS PRESTADORES. No podrá interpretarse que, en virtud de este contrato o de la relación por él originada, LA EMPRESA se constituya en empleador de LOS PRESTADORES.
+
+6. DE LA PROHIBICIÓN DE CESIÓN: Queda prohibida la cesión en todo o parte del presente contrato por parte de LOS PRESTADORES a terceras personas sin el consentimiento previo por escrito de LA EMPRESA. Si como profesionales permitiésemos la cesión sin el cumplimiento de este requisito, LA EMPRESA se reserva el derecho de rescindir este contrato, y exigir indemnización por los daños y perjuicios que dicho accionar le pudiere ocasionar.
+
+7. DE LA RESCISIÓN: Las partes se encuentran facultadas a declarar unilateralmente rescindido el contrato, dando aviso a la otra de modo fehaciente, con una antelación no menor a un plazo que se convenga, facturándo LOS PRESTADORES hasta el último día de efectiva prestación del servicio.
+
+8. DEL INCUMPLIMIENTO: En caso que cualquiera de las partes no cumpliera alguna de las obligaciones asumidas en el presente contrato, quedará constituida en mora de forma automática y sin necesidad de interpelación previa de ninguna naturaleza. La parte cumplidora podrá declarar rescindido el contrato e iniciar las acciones judiciales que por derecho correspondan, si intimada la parte incumplidora por un plazo convenido, no cumpliera con las obligaciones pendientes.
+
+9. DEL DOMICILIO Y LA JURISDICCIÓN: Obligación de constituir domicilio y designar la jurisdicción a los que verán atenidos en caso de problemas que deriben del contrato.
+
+**2. Describir quiénes y ante quién deben matricularse a nivel provincial para ejercer la Profesión.**
+
+**3. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.**
+
+**4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.**
+
+
+**5. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.**
+
+
+**6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.**
+
+
+**7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
+
+**8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
+
+
+
+
+
+
+
