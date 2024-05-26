@@ -41,6 +41,7 @@ Si uno de los integrantes reutiliza el código para un proyecto personal sin el 
 Si el hecho se configura como delito penal, se procede a presentar una denuncia, especificando la infracción y aportando pruebas como: versiones del código, correos electrónicos, mensajes u otros documentos que demuestren la autoría y el uso no autorizado. En este caso se aplicaría el Art. 172 del código Penal, que establece que si el uso del código fue con la intención de obtener un beneficio económico indebido, puede configurarse como una estafa.
 
 **6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.**
+
 En caso que la base de datos sea adulterada de manera externa, sin autorización de los propietarios de la misma, el instrumento legal que respalda a la empresa u organización es la Ley de Datos Personales 25.326 , la Ley de Propiedad Intelectual 11.723 y también la Ley de Firma Digital 25.506. También puede tomarse como instrumento de respaldo para la empresa el Código Penal Argentino.
 
 **7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
