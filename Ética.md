@@ -45,6 +45,7 @@ Si el hecho se configura como delito penal, se procede a presentar una denuncia,
 En caso que la base de datos sea adulterada de manera externa, sin autorización de los propietarios de la misma, el instrumento legal que respalda a la empresa u organización es la Ley de Datos Personales 25.326 , la Ley de Propiedad Intelectual 11.723 y también la Ley de Firma Digital 25.506. También puede tomarse como instrumento de respaldo para la empresa el Código Penal Argentino.
 
 **7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
+
 Considerando que los programadores y la empresa se encuentran en la provincia de Córdoba , Argentina:
 
 Cuando un programador incurra en negligencia, las partes afectadas podrían recurrir al Código Civil y Comercial de la Nación, que establece las normativas sobre responsabilidad civil por daños y perjuicios. Además, podrían aplicarse leyes específicas relacionadas con la industria de la tecnología y la informática, así como jurisprudencia local que haya sentado precedentes en casos similares.
@@ -52,11 +53,16 @@ Para obtener asesoramiento legal específico sobre un caso de negligencia por pa
 
 **8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
 
-Actuar de manera ética implica mantener la profesionalidad, la transparencia y la colaboración tanto con el cliente como con los colegas. Esto no solo garantiza una transición suave y sin conflictos, sino que también fortalece la reputación profesional y muestra un compromiso con los estándares éticos en el campo del desarrollo de software.
+Actuar de manera ética implica mantener una actitud profesional, respetuosa,transparente y colaborativa tanto hacia el cliente como hacia los colegas involucrados en este proceso. Esto no solo garantiza una transición suave y sin conflictos, sino que también fortalece la reputación profesional y muestra un compromiso con los estándares éticos en el campo del desarrollo de software.
 
+Frente a la decisión del cliente de reemplazar el sistema por otro proveedor es importante considerar algunas pautas éticas:
 
+1.Comunicación transparente: Informar al cliente de manera clara y transparente sobre los motivos que llevaron a su decisión, evitando ocultar información relevante.
 
+2.Colaboración con el nuevo proveedor: En caso de que se requiera transferir conocimientos o brindar asistencia al nuevo proveedor, colaborar de manera proactiva y profesional para facilitar el proceso de transición.
 
+3.Respeto hacia los colegas: Evitar realizar comentarios negativos sobre el cliente o el nuevo proveedor frente a colegas o en espacios públicos, manteniendo un ambiente profesional y respetuoso.
 
+4.Cumplimiento de acuerdos previos: En caso de existir contratos o acuerdos vigentes, cumplir con las obligaciones establecidas hasta el momento del reemplazo del sistema, respetando los términos y condiciones pactados.
 
-
+5.Aprendizaje y mejora continua: Reflexionar sobre las razones que llevaron al cliente a tomar la decisión de cambiar de proveedor, identificar áreas de mejora y utilizar la experiencia para fortalecer la calidad del servicio en el futuro.
