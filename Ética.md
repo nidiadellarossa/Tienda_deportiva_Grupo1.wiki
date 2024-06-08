@@ -66,3 +66,21 @@ Frente a la decisión del cliente de reemplazar el sistema por otro proveedor es
 4.Cumplimiento de acuerdos previos: En caso de existir contratos o acuerdos vigentes, cumplir con las obligaciones establecidas hasta el momento del reemplazo del sistema, respetando los términos y condiciones pactados.
 
 5.Aprendizaje y mejora continua: Reflexionar sobre las razones que llevaron al cliente a tomar la decisión de cambiar de proveedor, identificar áreas de mejora y utilizar la experiencia para fortalecer la calidad del servicio en el futuro.
+
+**9. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
+
+
+**10. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
+
+
+**11. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+
+
+**12. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+
+
+**13. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
+
+
+**14. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
+
