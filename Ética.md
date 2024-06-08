@@ -91,6 +91,17 @@ El registro del software en Argentina se inicia a través de la plataforma digit
 
 **10. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
 
+La Ley de Propiedad Intelectual N° 11.723 en Argentina protege diversas obras intelectuales, incluido el software, contra la reproducción no autorizada. Aquí hay algunas formas en que esta ley puede salvaguardar al software:
+
+- Derechos de autor: La ley otorga automáticamente derechos de autor al creador de un software una vez que este se crea y se fija en un medio tangible. Esto significa que el autor tiene el derecho exclusivo de reproducir, distribuir y modificar su software, así como el derecho a autorizar o prohibir su uso por parte de terceros.
+
+- Protección contra la reproducción no autorizada: La Ley 11.723 prohíbe la reproducción no autorizada de software protegido por derechos de autor. Esto significa que cualquier persona que copie, distribuya o reproduzca el software sin el permiso del titular de los derechos de autor estaría infringiendo la ley y sería sujeto a acciones legales.
+
+- Acciones legales y compensación: Si un software protegido por derechos de autor es replicado o utilizado sin autorización, el titular de los derechos de autor puede emprender acciones legales contra los infractores. Esto puede incluir la presentación de una demanda por violación de derechos de autor en un tribunal, buscando compensación por daños y perjuicios, así como medidas cautelares para detener la infracción.
+
+- Duración de la protección: En Argentina, los derechos de autor sobre el software están protegidos durante la vida del autor más 70 años después de su muerte. Esto significa que el software está protegido durante un período sustancial de tiempo, lo que proporciona seguridad al titular de los derechos de autor.
+
+- Registro de derechos de autor: Aunque el registro de derechos de autor no es obligatorio en Argentina, puede servir como prueba de la titularidad y la fecha de creación del software en caso de disputa legal. Registrar el software con la Dirección Nacional de Derecho de Autor brinda una mayor protección y facilita la defensa de los derechos de autor en caso de infracción.
 
 **11. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
