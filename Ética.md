@@ -69,6 +69,25 @@ Frente a la decisión del cliente de reemplazar el sistema por otro proveedor es
 
 **9. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
 
+El registro del software en Argentina se inicia a través de la plataforma digital del Registro Nacional de Software (RNS). Este trámite permite registrar ante la Dirección Nacional del Derecho de Autor el software de nuestra autoría que se encuentra ya en estado de conocimiento público, para llevarlo a cabo es necesario seguir los siguientes pasos:
+
+1. Preparación de la documentación: Se necesita tener toda la documentación necesaria para el registro de la obra a declarar:
+
+- Autor y/o coordinador (si fuera obra colectiva).
+- Breve descripción de la obra y calificación del software.
+- Identificación del titular o los titulares de corresponder.
+- Nro de CUIT/CUIL de los autores.
+- Datos de los editores.
+
+2. Pago del trámite y tasas: Se deben abonar el trámite al Fondo Cooperador Ley 23.412 DNDA-CESSI y una tasa por el registro del software al Fondo Nacional de las Artes. 
+
+3. Completar los formularios: El inicio del trámite implica completar todos los formularios requeridos con la información precisa sobre el software que deseas registrar. Esto puede incluir detalles como el nombre del software, una descripción del mismo, la tecnología utilizada, entre otros.
+
+4. Presentación de la documentación: Para dar avance se debe presentar toda la documentación necesaria junto con los formularios completados según las instrucciones proporcionadas por el Registro Nacional de Software. 
+
+5. Revisión y aprobación: Una vez que se haya presentado toda la documentación y se hayan pagado las tasas correspondientes, el Registro Nacional de Software revisará la solicitud. Esto puede implicar una evaluación técnica del software para verificar su originalidad y cumplimiento con las regulaciones.
+
+6. Obtención del certificado: Si la solicitud es aprobada, se obtendrá un certificado de registro del software por parte del Registro Nacional de Software. Este certificado confirma que tu software ha sido oficialmente registrado y puede ser utilizado legalmente en Argentina.
 
 **10. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
 
