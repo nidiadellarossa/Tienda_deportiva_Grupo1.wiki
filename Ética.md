@@ -137,7 +137,11 @@ En el caso de que un usuario denuncie a una empresa por divulgación de sus dato
 Para respaldarse jurídicamente frente a una denuncia por divulgación de datos personales, la empresa deberá demostrar que ha cumplido con las disposiciones legales en materia de protección de datos. Algunas formas de respaldarse podrían incluir:
 
 1.Demostrar consentimiento: Si la divulgación de los datos se realizó con el consentimiento del usuario, la empresa deberá contar con pruebas claras y verificables del consentimiento otorgado.
+
 2.Implementación de medidas de seguridad: La empresa deberá demostrar que ha implementado medidas técnicas y organizativas adecuadas para proteger los datos personales, como cifrado, controles de acceso y políticas de seguridad.
+
 3.Cumplimiento normativo: Es importante que la empresa pueda demostrar que cumple con todas las regulaciones y leyes aplicables en materia de protección de datos, incluyendo la designación de un responsable de protección de datos si es requerido por la legislación correspondiente.
+
 4.Procedimientos internos: Contar con políticas y procedimientos internos claros para el tratamiento de datos personales, incluyendo procesos para responder a solicitudes o denuncias relacionadas con la privacidad.
+
 5.Es fundamental que la empresa cuente con asesoramiento legal especializado en materia de protección de datos para asegurarse de cumplir con todas las obligaciones legales y estar preparada para responder a denuncias relacionadas con la divulgación indebida de datos personales.
