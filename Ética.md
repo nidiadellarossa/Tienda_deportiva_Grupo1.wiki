@@ -91,9 +91,9 @@ El registro del software en Argentina se inicia a través de la plataforma digit
 
 **10. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
 
-La Ley de Propiedad Intelectual N° 11.723 en Argentina protege diversas obras intelectuales, incluido el software, contra la reproducción no autorizada. Aquí hay algunas formas en que esta ley puede salvaguardar al software:
+La Ley de Propiedad Intelectual N° 11.723 en Argentina protege diversas obras intelectuales, incluido el software, contra la reproducción no autorizada. Algunas formas en que la ley enuncia para salvaguardar al software son:
 
-- Derechos de autor: La ley otorga automáticamente derechos de autor al creador de un software una vez que este se crea y se fija en un medio tangible. Esto significa que el autor tiene el derecho exclusivo de reproducir, distribuir y modificar su software, así como el derecho a autorizar o prohibir su uso por parte de terceros.
+- Derechos de autor: La ley otorga derechos de autor al creador de un software una vez que este se crea y se registra en el registro correspondiente. Esto significa que el autor tiene el derecho exclusivo de reproducir, distribuir y modificar su software, así como el derecho a autorizar o prohibir su uso por parte de terceros.
 
 - Protección contra la reproducción no autorizada: La Ley 11.723 prohíbe la reproducción no autorizada de software protegido por derechos de autor. Esto significa que cualquier persona que copie, distribuya o reproduzca el software sin el permiso del titular de los derechos de autor estaría infringiendo la ley y sería sujeto a acciones legales.
 
