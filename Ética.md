@@ -91,23 +91,34 @@ El registro del software en Argentina se inicia a través de la plataforma digit
 
 **10. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
 
-La Ley de Propiedad Intelectual N° 11.723 en Argentina protege diversas obras intelectuales, incluido el software, contra la reproducción no autorizada. Algunas formas en que la ley enuncia para salvaguardar al software son:
+La Ley de Propiedad Intelectual N° 11.723 en Argentina protege diversas obras intelectuales, incluido el software, contra la reproducción no autorizada. Es por eso que quien es reconocido como autor de un software tiene el derecho exclusivo de reproducir, distribuir y modificar su software, así como el derecho a autorizar o prohibir su uso por parte de terceros. En otras palabras, tiene sobre el software de su autoría derechos tanto morales, que comprenden el derecho a ser reconocido como autor de la obra y el derecho a la integridad de la misma y derechos patrimoniales, que le permiten explotar la obra, autorizar su uso, reproducción, distribución, transformación y comunicación pública.
+Por este motivo, si se verifica que el código ha sido replicado sin autorización del titular de los derechos (o sus herederos) se puede iniciar acciones legales contra el o los infractores que pueden ser de tipo:
 
-- Derechos de autor: La ley otorga derechos de autor al creador de un software una vez que este se crea y se registra en el registro correspondiente. Esto significa que el autor tiene el derecho exclusivo de reproducir, distribuir y modificar su software, así como el derecho a autorizar o prohibir su uso por parte de terceros.
+- Demandas civiles: Para solicitar indemnización por daños y perjuicios, así como medidas cautelares para prevenir o detener la infracción.
+- Acciones penales: La Ley de Propiedad Intelectual también prevé sanciones penales para la reproducción no autorizada de obras protegidas, incluyendo el software.
 
-- Protección contra la reproducción no autorizada: La Ley 11.723 prohíbe la reproducción no autorizada de software protegido por derechos de autor. Esto significa que cualquier persona que copie, distribuya o reproduzca el software sin el permiso del titular de los derechos de autor estaría infringiendo la ley y sería sujeto a acciones legales.
-
-- Acciones legales y compensación: Si un software protegido por derechos de autor es replicado o utilizado sin autorización, el titular de los derechos de autor puede emprender acciones legales contra los infractores. Esto puede incluir la presentación de una demanda por violación de derechos de autor en un tribunal, buscando compensación por daños y perjuicios, así como medidas cautelares para detener la infracción.
-
-- Duración de la protección: En Argentina, los derechos de autor sobre el software están protegidos durante la vida del autor más 70 años después de su muerte. Esto significa que el software está protegido durante un período sustancial de tiempo, lo que proporciona seguridad al titular de los derechos de autor.
-
-- Registro de derechos de autor: Aunque el registro de derechos de autor no es obligatorio en Argentina, puede servir como prueba de la titularidad y la fecha de creación del software en caso de disputa legal. Registrar el software con la Dirección Nacional de Derecho de Autor brinda una mayor protección y facilita la defensa de los derechos de autor en caso de infracción.
+En tanto, la duración de la protección en Argentina, de los derechos de autor sobre el software abarcan toda la vida del autor y se extiende  a sus herederos o derechohabientes hasta setenta años contados a partir del 1° de Enero del año siguiente al de la muerte del autor.  
 
 **11. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
+Es muy importante que antes de comenzar a trabajar en un proyecto, los integrantes del equipo de trabajo, como así también empleados que tengan acceso al código,  firmen acuerdos de confidencialidad. Estos acuerdos especifican que cualquier información y código desarrollados durante el proyecto son confidenciales y no pueden ser utilizados para fines personales o divulgados sin autorización.
+Como se mencionó en el apartado anterior, la Ley de Propiedad Intelectual (Ley N.º 11.723) protege los derechos de autor sobre el software. Si un integrante del equipo reutiliza el código sin autorización, estaría infringiendo estos derechos, y la empresa podría tomar acciones legales descritas a nivel nacional, ahora bien a nivel internacional existen varios convenios internacionales que protegen la propiedad intelectual, el más importante es el Convenio de Berna, que garantiza la protección de los derechos de autor en los países miembros es por ello que, en primer lugar, es fundamental que el país reconozca el software como una obra literaria dentro de su legislación de derechos de autor esto significa que el software protegido en Argentina automáticamente recibe protección en todos los demás países miembros del Convenio.
+El Convenio de Berna garantiza varios derechos a los autores, incluidos los derechos morales (derecho a ser reconocido como autor y a la integridad de la obra) y los derechos patrimoniales (derechos exclusivos de explotación, reproducción, distribución, etc.). Gracias a este convenio, el titular de los derechos también puede iniciar acciones legales en otros países miembros donde se haya producido la infracción. Esto garantiza que los derechos sean protegidos internacionalmente.
 
 **12. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
+En caso de adulteración de datos de una base de datos a nivel internacional, la empresa puede recurrir a una combinación de leyes nacionales sobre protección de datos personales, delitos informáticos, y propiedad intelectual, así como a tratados internacionales como el Convenio de Budapest. La empresa puede iniciar acciones legales tanto civiles como penales y debe implementar medidas prácticas para prevenir y responder a incidentes de ciberseguridad.
+
+Como instrumentos legales en Argentina existen:
+
+1. La ley de Protección de Datos Personales N.º 25.326 protege los datos personales y establece obligaciones para las empresas que manejan estos datos. La empresa puede recurrir a esta ley si los datos adulterados son datos personales, ya que la ley impone sanciones para la adulteración y acceso no autorizado a datos personales.
+2. La ley de Delitos Informáticos N° 26.388 penaliza los delitos informáticos, incluyendo el acceso no autorizado, la adulteración de datos y otros actos ilícitos relacionados con sistemas informáticos. La empresa puede presentar una denuncia bajo esta ley en caso de adulteración de datos.
+3. La ley de Propiedad Intelectual N.º 11.723 establece que las bases de datos pueden estar protegidas como compilaciones. Si la base de datos es una obra original que implica una selección o disposición creativa de los datos, su adulteración puede constituir una infracción de derechos de autor.
+
+Como instrumento legal a nivel internacionales existe:
+
+1. El Convenio de Budapest es un tratado internacional sobre delitos informáticos que facilita la cooperación internacional en la investigación y persecución de delitos informáticos. Argentina es parte de este convenio, lo que permite a la empresa solicitar cooperación internacional para investigar y perseguir a los responsables de la adulteración de datos.
+Implementar el Convenio de Budapest en Argentina implica la firma y ratificación del tratado, la adecuación de la legislación nacional para alinearla con las disposiciones del Convenio, el establecimiento de mecanismos de cooperación internacional, la capacitación de las autoridades, y la sensibilización del público. Además, es crucial monitorear y ajustar continuamente las políticas y procedimientos para asegurar una respuesta eficaz a la ciberdelincuencia.
 
 **13. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
 
